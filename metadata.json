@@ -1,0 +1,6 @@
+{
+  "name": "MusiqaBot",
+  "description": "Telegram musiqa boti uchun jonli qidiruv sinovi, tayyor tuzatilgan kod generatori va 'topilmadi' xatolarini tahlil qilish studiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
